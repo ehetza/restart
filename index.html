@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>REDSTART Academy | Capacitación en Habilidades Futuras</title>
+
+    <!-- Google Fonts: Poppins & Space Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Glow background overlay -->
+    <div class="glow-sphere glow-top-right"></div>
+    <div class="glow-sphere glow-bottom-left"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#" class="brand-logo">
+          <span class="logo-badge">REDSTART</span>
+          <span class="logo-sub">By Dekids</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="#programas" class="nav-link">Programas</a>
+          <a href="#metodologia" class="nav-link">Metodología</a>
+          <a href="#impacto" class="nav-link">Impacto</a>
+          <a href="#faq" class="nav-link">FAQ</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="#contacto" class="btn btn-primary btn-sm"
+            >Explorar cursos <span class="arrow">↗</span></a
+          >
+          <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="eyebrow">
+              <span class="star-icon">✨</span> CAPACITACIÓN PARA LÍDERES DEL
+              MAÑANA
+            </div>
+            <h1 class="hero-title">
+              Habilidades reales <br />
+              <span class="text-gradient">que transforman.</span>
+            </h1>
+            <p class="hero-subtitle">
+              Aprende a emprender, programar, dominar el marketing y gestionar
+              tus finanzas. Sin teoría obsoleta. Resultados prácticos para
+              construir tu propio camino.
+            </p>
+            <div class="hero-actions">
+              <a href="#programas" class="btn btn-primary btn-glow">
+                Comenzar ahora <span class="arrow">↗</span>
+              </a>
+              <a href="#metodologia" class="btn btn-secondary">
+                Conocer método
+              </a>
+            </div>
+
+            <div class="hero-features-pills">
+              <span class="pill-tag">✦ 100% Práctico</span>
+              <span class="pill-tag">✦ Mentores Senior</span>
+              <span class="pill-tag">✦ Proyectos Reales</span>
+            </div>
+          </div>
+
+          <!-- CSS Interactive Mockup / Visual Element -->
+          <div class="hero-visual">
+            <div class="mockup-window">
+              <div class="mockup-header">
+                <div class="dots"><span></span><span></span><span></span></div>
+                <span class="mockup-title">experiencia_interactiva.js</span>
+              </div>
+              <div class="mockup-body">
+                <div class="code-line">
+                  <span class="code-keyword">const</span>
+                  <span class="code-var">futuro</span> =
+                  <span class="code-keyword">new</span>
+                  <span class="code-func">Academy</span>({
+                </div>
+                <div class="code-line indent">
+                  <span class="code-prop">alumnos</span>:
+                  <span class="code-string">"Jóvenes Visión de Futuro"</span>,
+                </div>
+                <div class="code-line indent">
+                  <span class="code-prop">areas</span>: [<span
+                    class="code-string"
+                    >"Code"</span
+                  >, <span class="code-string">"Startups"</span>,
+                  <span class="code-string">"Marketing"</span>,
+                  <span class="code-string">"Finanzas"</span>],
+                </div>
+                <div class="code-line indent">
+                  <span class="code-prop">impacto</span>:
+                  <span class="code-string">"Exponencial 🚀"</span>
+                </div>
+                <div class="code-line">});</div>
+
+                <div class="interactive-card-preview">
+                  <div class="card-mini-head">
+                    <span class="badge-status">En vivo</span>
+                    <span class="card-mini-title">Bootcamp Intensivo</span>
+                  </div>
+                  <div class="progress-bar-container">
+                    <div class="progress-bar-fill"></div>
+                  </div>
+                  <div class="card-mini-foot">
+                    <span>Inscripciones Abiertas</span>
+                    <span class="highlight-text">98% Completado</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Programs / Courses Grid Section -->
+      <section class="programs-section" id="programas">
+        <div class="container">
+          <div class="section-header center">
+            <div class="section-badge">4 PILARES CLAVE</div>
+            <h2 class="section-title">
+              Programas diseñados para el mundo real.
+            </h2>
+            <p class="section-subtitle">
+              Aprende las 4 competencias con mayor demanda y potencial en la
+              economía digital.
+            </p>
+          </div>
+
+          <div class="programs-grid">
+            <!-- Program 1 -->
+            <div class="program-card">
+              <div class="program-icon-wrapper">
+                <span class="program-icon">🚀</span>
+              </div>
+              <div class="program-tag">Pilar 01</div>
+              <h3 class="program-title">Emprendimiento & Startups</h3>
+              <p class="program-desc">
+                De la idea al modelo de negocio escalable. Valida hipótesis,
+                crea tu producto mínimo viable y aprende a pichear ante
+                inversionistas.
+              </p>
+              <ul class="program-list">
+                <li>Design Thinking & Lean Startup</li>
+                <li>Modelos de monetización</li>
+                <li>Pitch Deck & Storytelling</li>
+              </ul>
+              <div class="program-footer">
+                <a href="#contacto" class="btn-text"
+                  >Ver temario completo <span class="arrow">↗</span></a
+                >
+              </div>
+            </div>
+
+            <!-- Program 2 -->
+            <div class="program-card featured">
+              <div class="featured-badge">Más Demandado</div>
+              <div class="program-icon-wrapper">
+                <span class="program-icon">💻</span>
+              </div>
+              <div class="program-tag">Pilar 02</div>
+              <h3 class="program-title">Programación & Dev Web</h3>
+              <p class="program-desc">
+                Construye aplicaciones, sitios web y software real. Domina la
+                lógica de código, interfaces modernas e inteligencia artificial.
+              </p>
+              <ul class="program-list">
+                <li>HTML5, CSS3 & JavaScript Moderno</li>
+                <li>Desarrollo de Apps y Landings</li>
+                <li>Integración con Herramientas IA</li>
+              </ul>
+              <div class="program-footer">
+                <a href="#contacto" class="btn btn-primary btn-sm"
+                  >Solicitar Becas <span class="arrow">↗</span></a
+                >
+              </div>
+            </div>
+
+            <!-- Program 3 -->
+            <div class="program-card">
+              <div class="program-icon-wrapper">
+                <span class="program-icon">📈</span>
+              </div>
+              <div class="program-tag">Pilar 03</div>
+              <h3 class="program-title">Marketing Digital & Growth</h3>
+              <p class="program-desc">
+                Aprende a captar clientes, posicionar marcas y crear estrategias
+                virales en redes sociales impulsadas por datos.
+              </p>
+              <ul class="program-list">
+                <li>Estrategia en Tik Tok & Meta Ads</li>
+                <li>Creación de contenido de conversión</li>
+                <li>Analítica & Growth Hacking</li>
+              </ul>
+              <div class="program-footer">
+                <a href="#contacto" class="btn-text"
+                  >Ver temario completo <span class="arrow">↗</span></a
+                >
+              </div>
+            </div>
+
+            <!-- Program 4 -->
+            <div class="program-card">
+              <div class="program-icon-wrapper">
+                <span class="program-icon">💎</span>
+              </div>
+              <div class="program-tag">Pilar 04</div>
+              <h3 class="program-title">Educación Financiera</h3>
+              <p class="program-desc">
+                Aprende a gestionar el dinero, presupuestar, entender el interés
+                compuesto e invertir con cabeza fría para tu futuro.
+              </p>
+              <ul class="program-list">
+                <li>Gestión de finanzas personales</li>
+                <li>Introducción a Inversiones & Cripto</li>
+                <li>Presupuestos para proyectos</li>
+              </ul>
+              <div class="program-footer">
+                <a href="#contacto" class="btn-text"
+                  >Ver temario completo <span class="arrow">↗</span></a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Methodology Section (Inspired by Image 2 tab/argument UI) -->
+      <section class="methodology-section" id="metodologia">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-badge">METODOLOGÍA ÚNICA</div>
+            <h2 class="section-title">
+              Antes de enseñar, construimos la experiencia.
+            </h2>
+            <p class="section-subtitle">
+              Una ruta de aprendizaje diseñada para que avances con claridad,
+              mentoría y práctica constante.
+            </p>
+          </div>
+
+          <!-- Interactive Steps Bar -->
+          <div class="steps-nav" id="stepsNav">
+            <button class="step-tab active" data-step="1">
+              <span class="step-num">01</span>
+              <span class="step-name">Diagnóstico</span>
+            </button>
+            <button class="step-tab" data-step="2">
+              <span class="step-num">02</span>
+              <span class="step-name">Bootcamp Práctico</span>
+            </button>
+            <button class="step-tab" data-step="3">
+              <span class="step-num">03</span>
+              <span class="step-name">Mentoría 1 a 1</span>
+            </button>
+            <button class="step-tab" data-step="4">
+              <span class="step-num">04</span>
+              <span class="step-name">Proyecto Real</span>
+            </button>
+            <button class="step-tab" data-step="5">
+              <span class="step-num">05</span>
+              <span class="step-name">Demo Day</span>
+            </button>
+          </div>
+
+          <!-- Display Box for Active Step -->
+          <div class="step-content-display">
+            <div class="step-card-grid">
+              <div class="step-card-info">
+                <span class="big-step-number" id="stepBigNum">01</span>
+                <h3 class="step-card-title" id="stepTitle">
+                  Diagnóstico y Perfilamiento
+                </h3>
+                <p class="step-card-desc" id="stepDesc">
+                  Evaluamos tus habilidades actuales e intereses clave para
+                  asignarte a una ruta de aprendizaje personalizada que maximice
+                  tu potencial desde el primer día.
+                </p>
+                <ul class="step-card-checklist" id="stepChecklist">
+                  <li>Test de habilidades digitales e intereses.</li>
+                  <li>Definición de metas académicas y profesionales.</li>
+                  <li>Asignación de grupo y mentores especializados.</li>
+                </ul>
+              </div>
+              <div class="step-card-visual">
+                <div class="glowing-target-circle">
+                  <div class="inner-circle">
+                    <span class="target-text" id="stepVisualText"
+                      >Diagnóstico Inicial</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats / Impact Section -->
+      <section class="stats-section" id="impacto">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="stat-item">
+              <div class="stat-number" data-target="2500">+0</div>
+              <div class="stat-label">Jóvenes Capacitados</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-target="94">0%</div>
+              <div class="stat-label">Construyen su Proyecto</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-target="80">+0</div>
+              <div class="stat-label">Mentores Expertos</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-target="98">0%</div>
+              <div class="stat-label">Satisfacción Global</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section (Accordion) -->
+      <section class="faq-section" id="faq">
+        <div class="container medium">
+          <div class="section-header center">
+            <div class="section-badge">PREGUNTAS FRECUENTES</div>
+            <h2 class="section-title">Resuelve tus dudas en segundos.</h2>
+          </div>
+
+          <div class="accordion">
+            <!-- FAQ 1 -->
+            <div class="accordion-item">
+              <button class="accordion-header">
+                <span
+                  >¿Necesito experiencia previa en programación o
+                  negocios?</span
+                >
+                <span class="accordion-icon">+</span>
+              </button>
+              <div class="accordion-body">
+                <p>
+                  No, ninguno de nuestros programas básicos requiere
+                  conocimientos previos. Diseñamos nuestras rutas desde nivel
+                  cero hasta avanzado con apoyo constante de mentores.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="accordion-item">
+              <button class="accordion-header">
+                <span>¿Para qué edades están enfocados los cursos?</span>
+                <span class="accordion-icon">+</span>
+              </button>
+              <div class="accordion-body">
+                <p>
+                  Nuestra metodología está pensada especialmente para jóvenes
+                  entre 14 y 26 años interesados en liderar, emprender y dominar
+                  tecnologías digitales.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="accordion-item">
+              <button class="accordion-header">
+                <span>¿Las clases son en vivo o grabadas?</span>
+                <span class="accordion-icon">+</span>
+              </button>
+              <div class="accordion-body">
+                <p>
+                  Combinamos sesiones sincrónicas en vivo con mentores para
+                  resolución de dudas y talleres prácticos, complementadas con
+                  material modular en plataforma.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="accordion-item">
+              <button class="accordion-header">
+                <span>¿Entregan certificado al terminar?</span>
+                <span class="accordion-icon">+</span>
+              </button>
+              <div class="accordion-body">
+                <p>
+                  Sí, al completar con éxito tu proyecto final y presentar en el
+                  Demo Day, recibes un certificado digital verificable
+                  respaldado por REDSTART y Dekids.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA / Contact Form Section -->
+      <section class="cta-section" id="contacto">
+        <div class="container">
+          <div class="cta-box">
+            <div class="cta-content">
+              <div class="eyebrow">✦ EL MOMENTO ES AHORA</div>
+              <h2 class="cta-title">¿Listo para construir tu futuro?</h2>
+              <p class="cta-desc">
+                Déjanos tus datos y un asesor te brindará información de becas y
+                próximos inicios de clases.
+              </p>
+
+              <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                  <input
+                    type="text"
+                    id="userName"
+                    placeholder="Tu nombre completo"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <input
+                    type="email"
+                    id="userEmail"
+                    placeholder="Tu correo electrónico"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <select id="userInterest" required>
+                    <option value="" disabled selected>
+                      Programa de interés
+                    </option>
+                    <option value="emprendimiento">
+                      Emprendimiento & Startups
+                    </option>
+                    <option value="programacion">Programación & Dev Web</option>
+                    <option value="marketing">
+                      Marketing Digital & Growth
+                    </option>
+                    <option value="finanzas">Educación Financiera</option>
+                  </select>
+                </div>
+                <button
+                  type="submit"
+                  class="btn btn-primary btn-block btn-glow"
+                >
+                  Solicitar Información <span class="arrow">↗</span>
+                </button>
+              </form>
+              <div id="formSuccess" class="form-success-msg hidden">
+                ✨ ¡Mensaje recibido! Te contactaremos muy pronto vía WhatsApp o
+                correo.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#" class="brand-logo">
+              <span class="logo-badge">REDSTART</span>
+              <span class="logo-sub">By Dekids</span>
+            </a>
+            <p class="footer-text">
+              Formando a la siguiente generación de emprendedores, creadores y
+              líderes digitales.
+            </p>
+          </div>
+
+          <div class="footer-links-group">
+            <h4 class="footer-heading">Programas</h4>
+            <ul>
+              <li><a href="#programas">Emprendimiento</a></li>
+              <li><a href="#programas">Programación Web</a></li>
+              <li><a href="#programas">Marketing Digital</a></li>
+              <li><a href="#programas">Educación Financiera</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links-group">
+            <h4 class="footer-heading">Navegación</h4>
+            <ul>
+              <li><a href="#metodologia">Metodología</a></li>
+              <li><a href="#impacto">Impacto</a></li>
+              <li><a href="#faq">Preguntas Frecuentes</a></li>
+              <li><a href="#contacto">Inscripciones</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links-group">
+            <h4 class="footer-heading">Redes</h4>
+            <ul>
+              <li><a href="#" target="_blank">Instagram ↗</a></li>
+              <li><a href="#" target="_blank">TikTok ↗</a></li>
+              <li><a href="#" target="_blank">LinkedIn ↗</a></li>
+              <li><a href="#" target="_blank">YouTube ↗</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 REDSTART By Dekids. Todos los derechos reservados.</p>
+          <div class="footer-legal">
+            <a href="#">Términos y Condiciones</a>
+            <a href="#">Privacidad</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
